@@ -230,7 +230,9 @@
   height: 100%;
   right: 0;
   bottom: 0;
-  background: var(--secondary);
+  background: url("../images/about-pattern.jpg");
+  background-position: center;
+  background-size: cover;
 }
 
 .about .about-text {
