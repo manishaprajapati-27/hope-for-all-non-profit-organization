@@ -353,9 +353,13 @@
   padding: 1rem 1.5rem;
   font-size: 1rem;
   border-radius: 5px;
-  /* border: 1px solid #ccc; */
-  border: 0;
+  border: 1px solid var(--light);
   box-shadow: 0 5px 8px #0000003f;
+}
+
+.get-involved .donate-form input:focus,
+.get-involved .donate-form select:focus {
+  border: 1px solid var(--primary);
 }
 
 /* Footer */
@@ -602,6 +606,9 @@
   .footer .footer-content {
     flex-direction: column;
     gap: 1rem;
+  }
+  .footer .footer-content .ft-info {
+    flex: 1 1 120px;
   }
 }
 
