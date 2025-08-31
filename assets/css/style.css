@@ -78,6 +78,14 @@
   padding: 10px 20px;
 }
 
+.header .upper-navbar .social-links a i {
+  transition: 0.3s all ease;
+}
+
+.header .upper-navbar .social-links a:hover i {
+  color: var(--tertiary);
+}
+
 .header .upper-navbar .social-links .txt {
   text-transform: uppercase;
   font-weight: 600;
@@ -447,6 +455,14 @@
   background: var(--tertiary);
   color: var(--secondary);
   transform: translateY(-5px);
+}
+
+.footer .footer-content .ft-info .social a i {
+  transition: 0.5s all ease;
+}
+
+.footer .footer-content .ft-info .social a:hover i {
+  color: var(--secondary);
 }
 
 .footer .copyright {
